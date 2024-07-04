@@ -123,8 +123,8 @@ Crear un programa interactivo del juego 2048 en el lenguaje de programación C, 
     - Para el soporte de fuentes TrueType en SDL2.
 
 ### Archivos de cabecera personalizados:
-1. `gui.g`
-2. `game-logic.g`
+1. `gui.h`
+2. `game-logic.h`
 3. `movement.h`
 
 # Implementacion
