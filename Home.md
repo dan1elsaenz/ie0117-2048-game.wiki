@@ -110,11 +110,7 @@ Crear un programa interactivo del juego 2048 en el lenguaje de programación C, 
 
 ### Bibliotecas estandar de C
 1. `time.h`
-    - Tiempo transcurrido y posición de nuevas casillas
-2. `stdlib.h`
-    - Memoria dinámica para el manejo del arreglo de números variable
-3.  `stdio.h `
-    - Para funciones de entrada/salida como printf y scanf.
+    - Tiempo transcurrido y posición de nuevas casillas.
 
 ### Bibliotecas de SDL
 1. `SDL2/SDL.h` 
@@ -150,4 +146,4 @@ Crea un ciclo for que realiza lo siguiente:
 - Fuera del ciclo libera la fuente despues de su uso y llama a la funcion de **render_board** para actualizar los cambios en la ventana . 
 
 ## main.c
-...
+Con respecto a la 
