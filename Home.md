@@ -53,10 +53,10 @@
     <li>
       <a href="#getting-started">Implementacion</a>
       <ul>
-        <li><a href="#prerequisites">Game-logic.c</a></li>
-        <li><a href="#installation">Movement.c</a></li>
-        <li><a href="#prerequisites">Gui.c</a></li>
-        <li><a href="#installation">Main.c</a></li>
+        <li><a href="#prerequisites">game-logic.c</a></li>
+        <li><a href="#installation">movement.c</a></li>
+        <li><a href="#prerequisites">gui.c</a></li>
+        <li><a href="#installation">main.c</a></li>
       </ul>
     </li>
     <li><a href="#usage">Resultados de ejecucion</a></li>
@@ -126,3 +126,28 @@ Crear un programa interactivo del juego 2048 en el lenguaje de programación C, 
 1. `gui.g`
 2. `game-logic.g`
 3. `movement.h`
+
+# Implementacion
+## game-logic.
+...
+
+## movement.c
+...
+
+## gui.c
+En esta tercera implementacion como se menciono previamente contiene la implementacion necesaria para implementar una interfaz grafica por medio de las bibliotecas SDL2 y SDL2_ttf mediante la declaracion de funciones undamentales para interactuar con el usuario, renderizar gráficos en la ventana del juego y manejar eventos de entrada.
+
+Contiene unicamente una funcion llamada render_board la cual se encarga de renderizar el tablero. El modo de operacion de esta funcion es el siguiente:
+- Inicializa las variables, establece el tamano de las celdas en pixeles, define el color de fondo.
+- Carga la fuente, configura el tamano a utilizar y establece el color a utilizar para redenrizar las celdas.
+
+Crea un ciclo for que realiza lo siguiente:
+- Renderiza el tablero.
+- Renderiza cada celda.
+- Renderiza el el texto de las celdas.
+- Limpia los recursos.
+
+- Fuera del ciclo libera la fuente despues de su uso y llama a la funcion de **render_board** para actualizar los cambios en la ventana . 
+
+## main.c
+...
