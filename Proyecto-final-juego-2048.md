@@ -62,7 +62,6 @@
     <li><a href="#usage">Resultados de ejecucion</a></li>
     <li><a href="#roadmap">Conclusiones</a></li>
     <li><a href="#contributing">Referencias</a></li>
-    <li><a href="#contributing">Anexos</a></li>
   </ol>
 </details>
 
