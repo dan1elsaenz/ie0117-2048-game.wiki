@@ -38,11 +38,11 @@
       <ul>
         <li><a href="#built-with">Objetivos</a></li>
         <li><a href="#built-with">Alcances</a></li>
-        <li><a href="#built-with">Librerias Implementadas</a></li>
+        <li><a href="#built-with">Librerías Implementadas</a></li>
       </ul>
     </li>
     <li>
-      <a href="#getting-started">Implementacion</a>
+      <a href="#getting-started">Implementación</a>
       <ul>
         <li><a href="#prerequisites">game-logic.c</a></li>
         <li><a href="#installation">movement.c</a></li>
@@ -50,7 +50,7 @@
         <li><a href="#installation">main.c</a></li>
       </ul>
     </li>
-    <li><a href="#usage">Resultados de ejecucion</a></li>
+    <li><a href="#usage">Resultados de ejecución</a></li>
     <li><a href="#roadmap">Conclusiones</a></li>
     <li><a href="#contributing">Referencias</a></li>
   </ol>
@@ -58,12 +58,16 @@
 
 <!-- ABOUT THE PROJECT -->
 ## Acerca del proyecto
-El presente proyecto del curso IE0117 - Programacion Bajo Plataformas Abiertas de la Universidad de Costa Rica consiste en la implementacion del juego 2048 en lenguaje de programacion C. Para el desarrollo del mismo fue necesario la creacion de 4 archivos en lenguaje C y 3 archivos de cabecera correspondientes. Estos se describen a continuacion:
-* main.c: Coordina la inicialización de recursos gráficos, la lógica del juego y la interacción con el usuario a través de SDL y SDL_ttf. 
+El presente proyecto del curso IE0117 - Programación bajo Plataformas Abiertas de la Universidad de Costa Rica consiste en la implementación del juego 2048 en lenguaje de programación C. Para el desarrollo del programa, fue necesario la creación de 4 archivos en el lenguaje C, divididos por funcionalidad, así como 3 archivos headers que contienen la declaración de las funciones y *data types* empleados. Los archivos de código se describen a continuación:
 
-* movement.c: Contiene las funciones específicas para manejar el movimiento y la fusión de las casillas en el juego 2048. 
-* game-logic.: Contiene las funciones esenciales para gestionar la lógica del juego 2048, incluyendo la inicialización del tablero, la generación de nuevas casillas, y la verificación del estado del juego (ganar o perder).
-* gui.c: Contiene las funciones necesarias para el manejo de la interfaz grafica del juego 2048 mediante el de SDL2.
+* `main.c`: Coordina la inicialización de recursos gráficos, la lógica del juego y la interacción con el usuario a través de **SDL** y **SDL_ttf**. 
+
+* `movement.c`: Contiene las funciones específicas para manejar el movimiento y la fusión de las casillas propias del juego 2048.
+
+* `game-logic`: Contiene las funciones esenciales para gestionar la lógica del juego 2048, incluyendo la inicialización del tablero, la generación de nuevas casillas y la verificación del estado del juego (ganar o perder).
+
+* `gui.c`: Contiene las funciones necesarias para el manejo de la interfaz grafica del juego 2048 mediante el uso de la librería **SDL2**.
+
 * gui.h: Archivo de encabezado personalizado para las funciones de la interfaz gráfica de usuario.
 * game-logic.h: Archivo de encabezado personalizado para las funciones de lógica del juego.
 * movement.h: Archivo de encabezado personalizado para las funciones de movimiento del juego.
