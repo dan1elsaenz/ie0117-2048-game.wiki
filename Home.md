@@ -212,4 +212,9 @@ Pero para que estas instrucciones puedan ejecutarse correctamente hay que seguir
 
 # Resultados
 
+# Referencias bibliográficas
+1. Meson Development Team, s.f. [Online]. Available: https://mesonbuild.com/Quick-guide.html
+2. S. Mitchell, SDL Game Development. Packt Publishing, abril 2013. [Online]. Available: https://play.google.com/store/books/details?id=SbmfrHIlhK4C&source=gbs_api
+
+
 <p align="right">(<a href="#readme-top">Volver al inicio</a>)</p>
