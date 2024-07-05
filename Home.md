@@ -176,8 +176,16 @@ La presente función tiene la funcionalidad de liberar la memoria dinámica rese
 
 - `fusionarCasillas(Game* game, char direccion)`
 
+La presente función recibe un puntero `Game* game` y un carácter con la dirección de movimiento `'u'`, `'d'`, `'l'`, `'r'`. Entonces, la funcionalidad que se implementa consiste en la fusión de casillas del mismo valor contiguas entre sí en la dirección ingresada.
+
+Para ello, se tienen las variables de `filaInicio`, `filaAvance`, `columnaInicio`, `columnaAvance`, `filaLimite` y `columnaLimite`, las cuales por medio de un `switch (direccion)`, se cambia su valor al requerido para la dirección de movimiento específica. 
+
+Luego, se recorre el tablero por medio de un ciclo `for` anidado dentro de otro ciclo `for`, para los cuales se utilizan las variables anteriores para determinar cómo se recorre el tablero. El valor inicial para ambos loops viene dado por las variables de `filaInicio` y `columnaInicio`, mientras que, la condición de terminación está dado por `filaLimite` y `columnaLimite`. El avance para cada bucle depende del valor de avance para filas y columnas, pues si se colocó que no se avanza en cierta dirección, entonces se coloca su valor de avance predeterminado como 1. Este proceso se hace por medio del operador ternario `?`.
+
+Entonces, para verificar que sí se pueda producir una fusión, se revisa que no se esté sobre una casilla nula, así como que el valor de la casilla actual y el valor de la casilla siguiente (dependiendo de la configuración de las variables de avance) sean iguales. Si se cumplen esas dos condiciones, se duplica el valor de la casilla actual y se hace 0 el valor de la casilla siguiente. Posteriormente, se llama la función `actualizarPuntuacion()` para sumar el puntaje producto de la fusión que se realizó. Finalmente, se corre la presente columna a la siguiente para evitar fusiones múltiples con un único movimiento. 
+
 ## `gui.c`
-En esta tercera implementacion como se menciono previamente contiene la implementacion necesaria para implementar una interfaz grafica por medio de las bibliotecas SDL2 y SDL2_ttf mediante la declaracion de funciones undamentales para interactuar con el usuario, renderizar gráficos en la ventana del juego y manejar eventos de entrada.
+En esta tercera implementacion como se menciono previamente contiene la implementacion necesaria para implementar una interfaz grafica por medio de las bibliotecas SDL2 y SDL2_ttf mediante la declaracion de funciones fundamentales para interactuar con el usuario, renderizar gráficos en la ventana del juego y manejar eventos de entrada.
 
 Contiene unicamente una funcion llamada render_board la cual se encarga de renderizar el tablero. El modo de operacion de esta funcion es el siguiente:
 - Inicializa las variables, establece el tamano de las celdas en pixeles, define el color de fondo.
