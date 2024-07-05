@@ -206,7 +206,18 @@ Al salir de los loops en cuestión, se liberan los recursos que se accedieron pa
 
 ## `main.c`
 - `main()`
-Se inicializa el generador de números aleatorios usando `srand(time(NULL))`, seguidamente se declara una variable `direccion`, la estructura de juego `game` y se le pide al usuario una entrada del tamaño del tablero que para que sea valida debe de estar entre 3 y 5. Segidamente
+
+Se inicializa el generador de números aleatorios usando `srand(time(NULL))`, seguidamente se declara una variable `direccion`, la estructura de juego `game` y se le pide al usuario una entrada del tamaño del tablero que para que sea valida debe de estar entre 3 y 5. Seguidamente se inicializa SDL para la ejecucion de la interfaz `SDL_Init(SDL_INIT_VIDEO)`, se inicializa el manejo de fuentes `(TTF_Init() < 0)`, se crea la ventana `SDL_CreateWindow1` la cual recibe como uno de sus argumentos el tamaño del tablero y finalmente se crea el renderizado `SDL_Renderer`.
+
+Una vez se crea la ventana y se inicializa el render se llama init_board(&game) para inicializar el tablero de juego, se agregan las dos primeras casillas random para inicializar el juego `addCasillaRandom(&game)` y se establece un bucle principal para verificar que el juego no haya terminado verificando `(!checkPerder(&game)` o que el usuario no haya ingresado q para salir `(!quit)`.
+
+Luego se da la gestion de eventos dentro del bucle que se encarga de verificar las entradas del usuario por medio de teclas o de las flechas con **q** para salir (!quit)`, **u** para mover arriba, **d** para mover abajo, **l** para mover hacia la izquierda y **r** para mover a la derecha. Cualquier otra entrada el sistema la reconoce como invalida. Una vez se verifique que sea valida la entrada del usuario se ejecutan   estas funciones dependiendo el caso que aplique `moverCasillas`, `addCasillaRandom` y `fusionarCasillas`  si el jugador no ha perdido o no ha ingresado **q** y se renderiza el tablero de acuerdo a lo ingresado `render_board(&game, renderer)`.
+
+Una vez el jugador haya perdido o ingresado **q** se destruye el renderizado y la ventana, se liberan los recursos freeTablero(&game) y se finaliza SDL_ttf con TTF_Quit(). Y finalmente el programa retorna 0 indicando la salida.
+
+
+
+
 
 
 
