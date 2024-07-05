@@ -84,7 +84,7 @@ Crear un programa interactivo del juego 2048 en el lenguaje de programación C, 
     - Animaciones sencillas de unión de casillas
     - Puntuación y puntuación máxima arriba del tablero
     - Tiempo jugado
-2. **Plataforma: Linux**
+2. **Plataforma:** Linux
 3. **Tablero**
     - 3-5 casillas por lado
 4. **Input del usuario**
