@@ -116,7 +116,15 @@ Esta función se utiliza para solicitarle al usuario por medio de la terminal, e
 
 La implementación consiste en que por medio de un `while` se repite el mensaje de input al usuario. Si se ingresa una entrada con las características solicitadas, entonces se sale del loop. En caso contrario, se imprime un mensaje de error, se limpia el buffer de entrada y se vuelve a solicitar la entrada.
 
-Se utilizó el valor de retorno de la función `scanf()` para validar el tipo de dato ingresado por el usuario. Luego por medio de la lógica condicional, se verificó el rango numérico de interés. 
+Se utilizó el valor de retorno de la función `scanf()` para validar el tipo de dato ingresado por el usuario. Luego por medio de la lógica condicional, se verificó el rango numérico de interés.
+
+- `init_board()`
+
+La presente función recibe como argumento un puntero al struct Game* game. Se encarga de inicializar el tablero, por medio de la reservación de memoria dinámica, con base en la entrada numérica ingresada en la función `checkSize()`. Se utilizaron punteros dobles y sencillos para reservar la memoria de las filas y columnas, respectivamente.
+
+De igual manera, se verifica que el proceso de reservación de memoria dinámica no retorne `NULL`, en caso de que hayan habido errores. En el caso contrario, se le asigna un valor de 0 a la casilla `game->tablero[i][j]`.
+
+Además, se inicializa la variable de `game->puntuacion = 0`. Esta variable se modifica al fusionar casillas para rastrear el progreso del jugador durante la partida.
 
 ## movement.c
 ...
