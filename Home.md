@@ -104,7 +104,7 @@ Crear un programa interactivo del juego 2048 en el lenguaje de programación C, 
 
 # Implementación
 
-Se estructuró el proyecto de tal forma que posea las siguientes secciones:
+Se estructuró el proyecto de tal forma que posee los siguientes directorios para dividir los archivos utilizados:
 - `src`
 - `include`
 - `build`
