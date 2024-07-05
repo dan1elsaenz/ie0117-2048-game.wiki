@@ -136,6 +136,12 @@ Recibe como argumento un puntero al struct Game* game. Por medio de un ciclo `wh
 
 - `addCasillaRandom(Game* game)`
 
+La presente función tiene el propósito de añadir una casilla random en el tablero entre las casillas vacías disponibles. Recibe el puntero al struct `Game* game` definido dentro de `main.c`.
+
+La implementación consiste en que se declaró una variable `int casillasVacias = 0`, la cual se utiliza para rastrear el número de casillas vacías. En caso de que la variable sea 0, se tiene que no se pueden agregar más casillas, pues si no se realiza un movimiento correcto, se pierde.
+
+Ahora bien, para 
+
 - `checkPerder(Game* game)`
 
 La función en cuestión se encarga de verificar si hay casillas vacías o no dentro del tablero para determinar si se perdió la partida o no. Recibe como argumento un puntero al struct Game* game.
@@ -150,7 +156,7 @@ Esta función, como lo indica su nombre, actualiza el valor de la variable `game
 
 - `freeTablero(Game* game)`
 
-La presente función tiene la funcionalidad de liberar la memoria dinámica reservada en la función `init_board()`. Entonces, se recorre cada una de las columnas del tablero y se libera la memoria en cuestión, por medio de la función `free()` de *stdio.h*. Finalmente, se libera la memoria reservada para las filas.
+La presente función tiene la funcionalidad de liberar la memoria dinámica reservada en la función `init_board()`. Entonces, se recorre cada una de las columnas del tablero y se libera la memoria en cuestión, por medio de la función `free()` de stdio.h. Finalmente, se libera la memoria reservada para las filas.
 
 ## `movement.c`
  - `moverCasillas(Game* game, char direccion)`
