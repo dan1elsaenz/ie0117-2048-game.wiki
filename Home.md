@@ -192,19 +192,17 @@ Luego, se recorre el tablero por medio de un ciclo `for` anidado dentro de otro 
 Entonces, para verificar que sí se pueda producir una fusión, se revisa que no se esté sobre una casilla nula, así como que el valor de la casilla actual y el valor de la casilla siguiente (dependiendo de la configuración de las variables de avance) sean iguales. Si se cumplen esas dos condiciones, se duplica el valor de la casilla actual y se hace 0 el valor de la casilla siguiente. Posteriormente, se llama la función `actualizarPuntuacion()` para sumar el puntaje producto de la fusión que se realizó. Finalmente, se corre la presente columna a la siguiente para evitar fusiones múltiples con un único movimiento. 
 
 ## `gui.c`
-En esta tercera implementacion como se menciono previamente contiene la implementacion necesaria para implementar una interfaz grafica por medio de las bibliotecas SDL2 y SDL2_ttf mediante la declaracion de funciones fundamentales para interactuar con el usuario, renderizar gráficos en la ventana del juego y manejar eventos de entrada.
+- `render_tablero()`
 
-Contiene unicamente una funcion llamada render_board la cual se encarga de renderizar el tablero. El modo de operacion de esta funcion es el siguiente:
-- Inicializa las variables, establece el tamano de las celdas en pixeles, define el color de fondo.
-- Carga la fuente, configura el tamano a utilizar y establece el color a utilizar para redenrizar las celdas.
+Esta sección contiene la implementación necesaria para mostrar una interfaz gráfica por medio de las bibliotecas **SDL2** y **SDL2_ttf**, mediante la declaración de la función `reader_tablero()`, la cual renderiza gráficos en la ventana del juego. Esta función recibe como argumento un puntero `Game* game`, así como un puntero a `SDL_Renderer* renderer`.
 
-Crea un ciclo for que realiza lo siguiente:
-- Renderiza el tablero.
-- Renderiza cada celda.
-- Renderiza el el texto de las celdas.
-- Limpia los recursos.
+Específicamente, la función se encarga de inicializar las variables necesarias para la ventana: establece el tamaño de las celdas del tablero en píxeles y define el color de fondo. También, se carga la fuente, configura el tamaño a utilizar y establece el color a utilizar para renderizar las celdas.
 
-- Fuera del ciclo libera la fuente despues de su uso y llama a la funcion de **render_board** para actualizar los cambios en la ventana . 
+Ahora bien, para cargar los datos de casilla del tablero a la ventana, se utiliza un `for` anidado dentro de otro `for`, con el fin de recorrer `game->tablero`, entrada por entrada. Entonces, se renderiza cada elemento `SDL_Rect cell`, al indicar su tamaño en píxeles. Con respecto al color de la celda, dependiendo de su contenido que tenga en la posición del tablero, se le asigna un color en específico.
+
+En cuanto al texto de la celda, de igual manera, dentro del loop, se verifica que la celda en cuestión no esté vacía (en caso de estarlo, no se muestra texto). Luego, se coloca en el centro de la casilla y se renderiza.
+
+Al salir de los loops en cuestión, se liberan los recursos que se accedieron para modificar la ventana y se actualiza esta con la nueva información con la función `SDL_RenderPresent(renderer)`.
 
 ## `main.c`
 Con respecto a la 
