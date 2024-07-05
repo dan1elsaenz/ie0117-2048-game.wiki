@@ -17,7 +17,7 @@
 - **Daniel Alberto Sáenz Obando** - C37099
 - **Elsa Valeria Roman Astua** - C26910
 - **Rodrigo Madrigal Montes** - C24458
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
 
 
 <!-- PROJECT SHIELDS -->
@@ -137,3 +137,6 @@ Crea un ciclo for que realiza lo siguiente:
 
 ## main.c
 Con respecto a la 
+
+
+<p align="right">(<a href="#readme-top">Volver al inicio</a>)</p>
