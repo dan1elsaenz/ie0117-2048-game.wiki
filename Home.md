@@ -110,6 +110,8 @@ Crear un programa interactivo del juego 2048 en el lenguaje de programación C, 
 # Implementación
 ## `game-logic.c`
 
+Como nota general para las funciones que reciben un puntero `Game* game`, se implementaron *pointer guards* para validar el argumento ingresado y que no se vaya a acceder a memoria no disponible.
+
 - `checkSize()`
 
 Esta función se utiliza para solicitarle al usuario por medio de la terminal, el tamaño del tablero sobre el que desea jugar; es decir, valida la entrada, verifica que esta sea un número entero entre 3 y 5.
@@ -128,14 +130,27 @@ Además, se inicializa la variable de `game->puntuacion = 0`. Esta variable se m
 
 - `printTablero(Game* game)`
 
+Esta función se encarga de imprimir el tablero en la terminal para propósitos de *debugging* de la lógica del juego implementada y de los movimientos y fusión de las casillas.
+
+Recibe como argumento un puntero al struct Game* game. Por medio de un ciclo `while`, recorre cada entrada de la matriz de memoria dinámica y las imprime en la terminal en forma de pseudo-tablero.
+
 - `addCasillaRandom(Game* game)`
 
 - `checkPerder(Game* game)`
 
-- `actualizarPuntuacion(Game* game)`
+La función en cuestión se encarga de verificar si hay casillas vacías o no dentro del tablero para determinar si se perdió la partida o no. Recibe como argumento un puntero al struct Game* game.
+
+Se inicializa una variable `int casillasVacias = 0`. Luego, se recorre el tablero con un `for` loop anidado dentro de otro `for` loop. Para cada casilla que tiene un valor de 0, se incrementa el valor de la variable en uno. 
+
+En cuanto a los valores de retorno de la función, se tiene que en caso de que no hayan casillas vacías, se retorna 1; es decir, se perdió el juego. Si hay casillas vacías, entonces se retorna 0, lo cual indica que todavía no se ha perdido la partida. 
+
+- `actualizarPuntuacion(Game* game, int puntuacion)`
+
+Esta función, como lo indica su nombre, actualiza el valor de la variable `game->puntuacion` con la puntuación ingresada como argumento, al sumarla al valor previo obtenido. Entonces, recibe como argumento un puntero `Game* game` al struct generado en el `main.c` para almacenar la información de la partida.
 
 - `freeTablero(Game* game)`
 
+La presente función tiene la funcionalidad de liberar la memoria dinámica reservada en la función `init_board()`. Entonces, se recorre cada una de las columnas del tablero y se libera la memoria en cuestión, por medio de la función `free()` de *stdio.h*. Finalmente, se libera la memoria reservada para las filas.
 
 ## `movement.c`
  - `moverCasillas(Game* game, char direccion)`
