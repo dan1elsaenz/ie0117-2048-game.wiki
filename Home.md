@@ -137,12 +137,12 @@ Además, se inicializa la variable de `game->puntuacion = 0`. Esta variable se m
 - `freeTablero(Game* game)`
 
 
-## movement.c
+## `movement.c`
  - `moverCasillas(Game* game, char direccion)`
 
 - `fusionarCasillas(Game* game, char direccion)`
 
-## gui.c
+## `gui.c`
 En esta tercera implementacion como se menciono previamente contiene la implementacion necesaria para implementar una interfaz grafica por medio de las bibliotecas SDL2 y SDL2_ttf mediante la declaracion de funciones undamentales para interactuar con el usuario, renderizar gráficos en la ventana del juego y manejar eventos de entrada.
 
 Contiene unicamente una funcion llamada render_board la cual se encarga de renderizar el tablero. El modo de operacion de esta funcion es el siguiente:
@@ -157,7 +157,7 @@ Crea un ciclo for que realiza lo siguiente:
 
 - Fuera del ciclo libera la fuente despues de su uso y llama a la funcion de **render_board** para actualizar los cambios en la ventana . 
 
-## main.c
+## `main.c`
 Con respecto a la 
 
 
