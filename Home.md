@@ -223,6 +223,7 @@ Una vez el jugador haya perdido o ingresado **q** se destruye el renderizado y l
 
 ## Build system: Meson
 
+Meson es un sistema de construcción de código abierto, su función en este proyecto es poder compilar y unir los archivos `main.c`, `movement.c`, `game-logic.c` y `gui.c` con sus respectivos archivos *header* en un solo ejecutable `2048`. 
 
 
 
