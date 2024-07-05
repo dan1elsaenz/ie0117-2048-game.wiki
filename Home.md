@@ -120,6 +120,10 @@ La implementación consiste en que por medio de un `while` se repite el mensaje 
 
 Se utilizó el valor de retorno de la función `scanf()` para validar el tipo de dato ingresado por el usuario. Luego por medio de la lógica condicional, se verificó el rango numérico de interés.
 
+- `checkTecla()`
+
+Esta función sigue una lógica similar a `checkSize()`. Tiene el propósito de validar la entrada del usuario cuando se ejecuta el juego dentro de la terminal para efectos de *debugging*. Verifica que la entrada ingresada por el usuario corresponda a los caracteres `'u'`, `'d'`, `'l'`, `'r'`, para mover las casillas en la dirección arriba, abajo, izquierda o derecha, respectivamente. 
+
 - `init_board(Game* game)`
 
 La presente función recibe como argumento un puntero al struct Game* game. Se encarga de inicializar el tablero, por medio de la reservación de memoria dinámica, con base en la entrada numérica ingresada en la función `checkSize()`. Se utilizaron punteros dobles y sencillos para reservar la memoria de las filas y columnas, respectivamente.
@@ -140,7 +144,9 @@ La presente función tiene el propósito de añadir una casilla random en el tab
 
 La implementación consiste en que se declaró una variable `int casillasVacias = 0`, la cual se utiliza para rastrear el número de casillas vacías. En caso de que la variable sea 0, se tiene que no se pueden agregar más casillas, pues si no se realiza un movimiento correcto, se pierde.
 
-Ahora bien, para 
+Ahora bien, para el cálculo de la posición de la nueva casilla aleatoria, se genera un número aleatorio entre 0 y `casillasVacias-1`. Para el cálculo del valor de la casilla nueva, se genera un número aleatorio que da dos posibilidades: 2 o 4, como son las reglas del juego. Para esto, se utilizó la función `rand()` propia de la biblioteca `time.h`.
+
+Para agregar la casilla aleatoria en la posición calculada, se emplea una lógica que consiste en que se recorre el tablero completo, por cada casilla vacía que se encuentra, se reduce en 1 el valor de la variable `casillasVacias`. Por lo que, cuando la variable en cuestión es 0, significa que se alcanzó la casilla deseada y actualiza al valor aleatorio generado (2 o 4).
 
 - `checkPerder(Game* game)`
 
