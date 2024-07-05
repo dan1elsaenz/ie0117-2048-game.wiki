@@ -102,13 +102,13 @@ Crear un programa interactivo del juego 2048 en el lenguaje de programación C, 
 2. `SDL2/SDL_ttf.h`
     - Para el soporte de la fuente TrueType en **SDL2**. Se utilizó para añadirle una tipografía especial a la interfaz gráfica.
 
-### Archivos de cabecera personalizados:
+### Archivos de cabecera (headers):
 1. `gui.h`
 2. `game-logic.h`
 3. `movement.h`
 
-# Implementacion
-## game-logic.
+# Implementación
+## `game-logic.c`
 
 - `checkSize()`
 
