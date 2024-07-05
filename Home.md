@@ -223,7 +223,18 @@ Una vez el jugador haya perdido o ingresado **q** se destruye el renderizado y l
 
 ## Build system: Meson
 
-Meson es un sistema de construcción de código abierto, su función en este proyecto es poder compilar y unir los archivos `main.c`, `movement.c`, `game-logic.c` y `gui.c` con sus respectivos archivos *header* en un solo ejecutable `2048`. 
+Meson es un sistema de construcción de código abierto, su función en este proyecto es poder compilar y unir los archivos `main.c`, `movement.c`, `game-logic.c` y `gui.c` con sus respectivos archivos *header* en un solo ejecutable `2048`. En este archivo primero se definen las propiedades generales del proyecto como el nombre, lenguaje y versión. Posteriormente se definen las dependencias del proyecto `sdl2` y `sdl2_ttf`. Esto para que el meson durante la ejecución verificará si estas se encuentran instaladas para poder generar la carpeta `build`, en caso contrario indicará que no se encontró alguna de las dependencias. 
+
+Luego se incluyen los archivos *header* y la fuente que se encuentran en `include`. Seguido de esto se dividen los archivos de fuente que hay en `src` en tres categorías:
+- `game_sources`
+- `gui_sources`
+- `main_source`
+
+Esto para tener una mayor claridad que a que parte del proyecto pertenece cada archivo de fuente, y posteriormente se unen todos los archivos de fuente en una sola línea que contiene todos los archivos `src = game_sources + gui_sources + main_source`. Y por último meson generará el ejecutable `2048`uniendo todas las estructuras previamente definidas. 
+
+Pero para que estas instrucciones puedan ejecutarse correctamente hay que seguir ciertos pasos.
+
+
 
 
 
