@@ -58,13 +58,13 @@
 
 <!-- ABOUT THE PROJECT -->
 ## Acerca del proyecto
-El presente proyecto del curso IE0117 - Programación bajo Plataformas Abiertas de la Universidad de Costa Rica consiste en la implementación del juego 2048 en lenguaje de programación C. Para el desarrollo del programa, fue necesario la creación de 4 archivos en el lenguaje C, divididos por funcionalidad, así como 3 archivos headers que contienen la declaración de las funciones y *data types* empleados. Los archivos de código se describen a continuación:
+El presente proyecto del curso IE0117 - Programación bajo Plataformas Abiertas de la Universidad de Costa Rica consiste en la implementación del juego 2048 en lenguaje de programación C. Para el desarrollo del programa, fue necesario la segmentación de las funcionalidades requeridas para implementar una solución modular, que sea escalable y facilite la corrección de errores o cambios en el código. Por ende, se crearon 4 archivos de C, divididos por propósito, así como 3 archivos *headers* que contienen la declaración de las funciones y *data types* empleados. Los archivos de código se describen a continuación:
 
 * `main.c`: Coordina la inicialización de recursos gráficos, la lógica del juego y la interacción con el usuario a través de **SDL** y **SDL_ttf**. 
 
 * `movement.c`: Contiene las funciones específicas para manejar el movimiento y la fusión de las casillas propias del juego 2048.
 
-* `game-logic`: Contiene las funciones esenciales para gestionar la lógica del juego 2048, incluyendo la inicialización del tablero, la generación de nuevas casillas y la verificación del estado del juego (ganar o perder).
+* `game-logic.c`: Contiene las funciones esenciales para gestionar la lógica del juego 2048, incluyendo la inicialización del tablero, la generación de nuevas casillas y la verificación del estado del juego (ganar o perder).
 
 * `gui.c`: Contiene las funciones necesarias para el manejo de la interfaz grafica del juego 2048 mediante el uso de la librería **SDL2**.
 
@@ -74,19 +74,13 @@ El presente proyecto del curso IE0117 - Programación bajo Plataformas Abiertas 
 
 ### Objetivo general
 
-Crear un programa interactivo del juego 2048 en el lenguaje de programación C, por medio del uso de la biblioteca open source SDL2 para la interfaz gráfica del proyecto.**
+Crear un programa interactivo del juego 2048 en el lenguaje de programación C, por medio del uso de la biblioteca *open source* SDL2 para la interfaz gráfica del proyecto.
 
 ### Objetivos específicos
 
-1. **Lógica de programación del juego 2048**
-    - Condiciones de victoria/derrota
-    - Movimientos
-    - Combinación de casillas
-2. **Interfaz gráfica con la biblioteca SDL2**
-3. **Documentación detallada del proyecto en GitHub**
-    - Instalación de bibliotecas
-    - Compilación
-    - Ejecución
+1. Implementar una lógica de programación propia del juego 2048 que incluya el manejo de condiciones de victoria y derrota, los movimientos posibles para el jugador y la combinación de casillas.
+2. Diseñar una interfaz gráfica con la biblioteca **SDL2** para la interacción con el usuario, donde se muestre la puntuación y tiempo transcurrido en el juego.
+3. Documentar detalladamente el proyecto, la instalación de la biblioteca utilizada, la compilación del programa y la ejecución en el repositorio de GitHub destinado para este propósito.
 
 ## Alcances
 
@@ -102,15 +96,15 @@ Crear un programa interactivo del juego 2048 en el lenguaje de programación C, 
 
 ## Bibliotecas a utilizar:
 
-### Bibliotecas estandar de C
+### Bibliotecas estándar de C
 1. `time.h`
-    - Tiempo transcurrido y posición de nuevas casillas.
+    - Rastreo del tiempo transcurrido durante el juego y generación de la posición de nuevas casillas.
 
-### Bibliotecas de SDL
+### Bibliotecas de **SDL2**
 1. `SDL2/SDL.h` 
-    - Para todas las funciones y tipos de datos de SDL2 que proporcionan una capa de abstracción para gráficos, sonido y entrada.
+    - Para la generación de una ventana que funcione como interfaz gráfica del juego. La biblioteca proporciona funciones y tipos de datos que proporcionan una capa de abstracción para gráficos, sonido y entrada.
 2. `SDL2/SDL_ttf.h`
-    - Para el soporte de fuentes TrueType en SDL2.
+    - Para el soporte de la fuente TrueType en **SDL2**. Se utilizó para añadirle una tipografía especial a la interfaz gráfica.
 
 ### Archivos de cabecera personalizados:
 1. `gui.h`
