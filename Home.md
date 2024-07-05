@@ -68,10 +68,6 @@ El presente proyecto del curso IE0117 - Programación bajo Plataformas Abiertas 
 
 * `gui.c`: Contiene las funciones necesarias para el manejo de la interfaz grafica del juego 2048 mediante el uso de la librería **SDL2**.
 
-* gui.h: Archivo de encabezado personalizado para las funciones de la interfaz gráfica de usuario.
-* game-logic.h: Archivo de encabezado personalizado para las funciones de lógica del juego.
-* movement.h: Archivo de encabezado personalizado para las funciones de movimiento del juego.
-
 ### Objetivo general
 
 Crear un programa interactivo del juego 2048 en el lenguaje de programación C, por medio del uso de la biblioteca *open source* SDL2 para la interfaz gráfica del proyecto.
@@ -113,7 +109,8 @@ Crear un programa interactivo del juego 2048 en el lenguaje de programación C, 
 
 # Implementacion
 ## game-logic.
-...
+
+### `checkSize()`
 
 ## movement.c
 ...
