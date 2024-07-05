@@ -102,12 +102,19 @@ Crear un programa interactivo del juego 2048 en el lenguaje de programación C, 
 2. `SDL2/SDL_ttf.h`
     - Para el soporte de la fuente TrueType en **SDL2**. Se utilizó para añadirle una tipografía especial a la interfaz gráfica.
 
-### Archivos de cabecera (headers):
-1. `gui.h`
-2. `game-logic.h`
-3. `movement.h`
-
 # Implementación
+
+Se estructuró el proyecto de tal forma que posea las siguientes secciones:
+- `src`
+- `include`
+- `build`
+
+En el directorio `src`, se incluyó el código fuente del programa; es decir, los archivos con extensión `.c`, con las definiciones de las funciones y el archivo `main.c`, el cual corresponde al punto de entrada al ejecutarlo. Entonces, este directorio contiene a los archivos: `main.c`, `game-logic.c`, `gui.c` y `movement.c`.
+
+El directorio `include` contiene los archivos de cabecera o *header files*, que incluyen las declaraciones de las funciones y *data types* específicos. De esta forma, el presente directorio abarca los siguientes archivos: `game-logic.h`, `gui.h` y `movement.h`. En el primero, se encuentra la declaración de las funciones del archivo `game-logic.c`, así como la declaración del *data type* `struct Game`, para almacenar las variables de `puntuacion`, `tablero`, `tamanoTablero`. El archivo `gui.h` posee la declaración de la función utilizada para el renderizado de la ventana del tablero. Finalmente, `movement.h` tiene la declaración de las funciones del movimiento y fusión de casillas. Para todos los archivos *header* mencionados, se implementaron directivas de preprocesador para evitar la doble inclusión de cierto archivo, por ejemplo.
+
+En el directorio `build`, se incluyó el archivo `meson.build` para la construcción del proyecto y la inclusión de las dependencias utilizadas, en este caso, la biblioteca de **SDL2**.
+
 ## `game-logic.c`
 
 Como nota general para las funciones que reciben un puntero `Game* game`, se implementaron *pointer guards* para validar el argumento ingresado y que no se vaya a acceder a memoria no disponible.
