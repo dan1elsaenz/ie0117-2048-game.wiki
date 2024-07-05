@@ -113,7 +113,9 @@ Crear un programa interactivo del juego 2048 en el lenguaje de programación C, 
 - `checkSize()`
 
 Esta función se utiliza para solicitarle al usuario por medio de la terminal, el tamaño del tablero sobre el que desea jugar; es decir, valida la entrada, verifica que esta sea un número entero entre 3 y 5.
+
 La implementación consiste en que por medio de un `while` se repite el mensaje de input al usuario. Si se ingresa una entrada con las características solicitadas, entonces se sale del loop. En caso contrario, se imprime un mensaje de error, se limpia el buffer de entrada y se vuelve a solicitar la entrada.
+
 Se utilizó el valor de retorno de la función `scanf()` para validar el tipo de dato ingresado por el usuario. Luego por medio de la lógica condicional, se verificó el rango numérico de interés. 
 
 ## movement.c
