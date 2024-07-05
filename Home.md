@@ -205,7 +205,9 @@ En cuanto al texto de la celda, de igual manera, dentro del loop, se verifica qu
 Al salir de los loops en cuestión, se liberan los recursos que se accedieron para modificar la ventana y se actualiza esta con la nueva información con la función `SDL_RenderPresent(renderer)`.
 
 ## `main.c`
-Con respecto a la 
+- `main()`
+Se inicializa el generador de números aleatorios usando `srand(time(NULL))`, seguidamente se declara una variable `direccion`, la estructura de juego `game` y se le pide al usuario una entrada del tamaño del tablero que para que sea valida debe de estar entre 3 y 5. Segidamente
+
 
 
 ## Build system: Meson
