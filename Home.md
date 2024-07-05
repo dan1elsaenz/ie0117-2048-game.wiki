@@ -28,34 +28,6 @@
 *** for contributors-url, forks-url, etc. This is an optional, concise syntax you may use.
 *** https://www.markdownguide.org/basic-syntax/#reference-style-links
 
-
-<!-- TABLA DE CONTENIDOS -->
-<details>
-  <summary>Tabla de contenidos</summary>
-  <ol>
-    <li>
-      <a href="#about-the-project">Acerca del Proyecto</a>
-      <ul>
-        <li><a href="#built-with">Objetivos</a></li>
-        <li><a href="#built-with">Alcances</a></li>
-        <li><a href="#built-with">Librerías Implementadas</a></li>
-      </ul>
-    </li>
-    <li>
-      <a href="#getting-started">Implementación</a>
-      <ul>
-        <li><a href="#prerequisites">game-logic.c</a></li>
-        <li><a href="#installation">movement.c</a></li>
-        <li><a href="#prerequisites">gui.c</a></li>
-        <li><a href="#installation">main.c</a></li>
-      </ul>
-    </li>
-    <li><a href="#usage">Resultados de ejecución</a></li>
-    <li><a href="#roadmap">Conclusiones</a></li>
-    <li><a href="#contributing">Referencias</a></li>
-  </ol>
-</details>
-
 <!-- ABOUT THE PROJECT -->
 # Acerca del proyecto
 El presente proyecto del curso IE0117 - Programación bajo Plataformas Abiertas de la Universidad de Costa Rica consiste en la implementación del juego 2048 en lenguaje de programación C. Para el desarrollo del programa, fue necesario la segmentación de las funcionalidades requeridas para implementar una solución modular, que sea escalable y facilite la corrección de errores o cambios en el código. Por ende, se crearon 4 archivos de C, divididos por propósito, así como 3 archivos *headers* que contienen la declaración de las funciones y *data types* empleados. Los archivos de código se describen a continuación:
