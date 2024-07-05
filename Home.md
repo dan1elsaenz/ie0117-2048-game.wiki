@@ -68,6 +68,8 @@ El presente proyecto del curso IE0117 - Programación bajo Plataformas Abiertas 
 
 * `gui.c`: Contiene las funciones necesarias para el manejo de la interfaz grafica del juego 2048 mediante el uso de la librería **SDL2**.
 
+***
+
 ### Objetivo general
 
 Crear un programa interactivo del juego 2048 en el lenguaje de programación C, por medio del uso de la biblioteca *open source* SDL2 para la interfaz gráfica del proyecto.
