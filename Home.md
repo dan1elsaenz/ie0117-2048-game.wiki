@@ -5,7 +5,7 @@
     <img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/2048.png" alt="Logo" width="80" height="80">
   </a>
 
-<h1 align="center">Proyecto de final de curso\ Programación bajo plataformas abiertas IE-0117</h1>
+<h1 align="center">Proyecto de final de curso - Programación bajo plataformas abiertas IE-0117</h1>
 
   <p align="center">
     Programa interactivo del juego 2048 en lenguaje de programación C.
