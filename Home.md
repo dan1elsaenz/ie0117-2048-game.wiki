@@ -176,6 +176,10 @@ La presente función tiene la funcionalidad de liberar la memoria dinámica rese
 ## `movement.c`
  - `moverCasillas(Game* game, char direccion)`
 
+Esta función se encarga de mover las casillas no nulas hacia una dirección dada por el argumento `direccion` que recibe. También, recibe un puntero `Game* game` que contiene la información del juego.
+
+Entonces, se implementó esta función de tal forma que tiene una variable `casillasMovidas`, que aumenta su valor siempre que se mueva una casilla dentro del tablero. Luego, por medio de un `switch` se valida la dirección de movimiento y se emplea un `for` loop anidado dentro de otro `for` loop, para recorrer el tablero en una dirección específica. Para todas las direcciones, se verifica con cada repetición de los loops que la posición actual sea distinta de 0; en caso de serlo, se tiene que mover el valor de esta casilla hacia la dirección indicada, siempre que la casilla que esté siguiente a la presente sea igual a 0 (permita el movimiento). 
+
 - `fusionarCasillas(Game* game, char direccion)`
 
 La presente función recibe un puntero `Game* game` y un carácter con la dirección de movimiento `'u'`, `'d'`, `'l'`, `'r'`. Entonces, la funcionalidad que se implementa consiste en la fusión de casillas del mismo valor contiguas entre sí en la dirección ingresada.
