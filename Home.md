@@ -138,7 +138,9 @@ Además, se inicializa la variable de `game->puntuacion = 0`. Esta variable se m
 
 
 ## movement.c
-...
+ - `moverCasillas(Game* game, char direccion)`
+
+- `fusionarCasillas(Game* game, char direccion)`
 
 ## gui.c
 En esta tercera implementacion como se menciono previamente contiene la implementacion necesaria para implementar una interfaz grafica por medio de las bibliotecas SDL2 y SDL2_ttf mediante la declaracion de funciones undamentales para interactuar con el usuario, renderizar gráficos en la ventana del juego y manejar eventos de entrada.
