@@ -241,4 +241,4 @@ En cuanto a las posibles mejoras del proyecto, se tiene que se podría implement
 4. GeeksForGeeks. SDL library in C/C++ with examples. https://www.geeksforgeeks.org/sdl-library-in-c-c-with-examples/
 
 
-<p align="right">(<a href="#readme-top">Volver al inicio</a>)</p>
+<p align="right">(<a href="#home">Volver al inicio</a>)</p>
