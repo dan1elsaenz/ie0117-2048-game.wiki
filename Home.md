@@ -225,7 +225,7 @@ En este apartado se muestran algunos de los resultados obtenidos al momento de l
 <img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/condiciondeperdida.png" alt="Logo" width="470" height="195">
 
 * **Abandono de partida**: durante cualquier momento de la ejecución del juego, el usuario puede abandonar/quitar la partida. La siguiente imagen representa el texto donde se transmite la condición previamente explicada.
-<img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/condicion de salida.png" alt="Logo" width="500" height="218">
+<img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/condicion de salida.png" alt="Logo" width="500" height="180">
 
 
 # Referencias bibliográficas
