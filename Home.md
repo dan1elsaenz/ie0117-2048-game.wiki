@@ -29,7 +29,7 @@
 *** https://www.markdownguide.org/basic-syntax/#reference-style-links
 
 <!-- ABOUT THE PROJECT -->
-# Acerca del proyecto
+# Introducción
 El presente proyecto del curso IE0117 - Programación bajo Plataformas Abiertas de la Universidad de Costa Rica consiste en la implementación del juego 2048 en lenguaje de programación C. Para el desarrollo del programa, fue necesario la segmentación de las funcionalidades requeridas para implementar una solución modular, que sea escalable y facilite la corrección de errores o cambios en el código. Por ende, se crearon 4 archivos de C, divididos por propósito, así como 3 archivos *headers* que contienen la declaración de las funciones y *data types* empleados. Los archivos de código se describen a continuación:
 
 * `main.c`: Coordina la inicialización de recursos gráficos, la lógica del juego y la interacción con el usuario a través de **SDL** y **SDL_ttf**. 
