@@ -235,6 +235,8 @@ En cuanto a las posibles mejoras del proyecto, se tiene que se podría implement
 # Referencias bibliográficas
 1. Meson Development Team, s.f. [Online]. Available: https://mesonbuild.com/Quick-guide.html
 2. S. Mitchell, SDL Game Development. Packt Publishing, abril 2013. [Online]. Available: https://play.google.com/store/books/details?id=SbmfrHIlhK4C&source=gbs_api
+3. SDL Library Documentation. https://documentation.help/SDL/index.html
+4. GeeksForGeeks. SDL library in C/C++ with examples. https://www.geeksforgeeks.org/sdl-library-in-c-c-with-examples/
 
 
 <p align="right">(<a href="#readme-top">Volver al inicio</a>)</p>
