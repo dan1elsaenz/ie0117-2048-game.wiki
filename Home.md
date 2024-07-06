@@ -226,6 +226,11 @@ En este apartado se muestran algunos de los resultados obtenidos al momento de l
 * **Abandono de partida**: durante cualquier momento de la ejecución del juego, el usuario puede abandonar/quitar la partida. La siguiente imagen representa el texto donde se transmite la condición previamente explicada.
 <img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/condicion de salida.png" alt="Logo" width="420" height="135">
 
+## Conclusiones
+
+El desarrollo del juego 2048 en C con SDL2 se concluye como relativamente exitoso. Este incluye una lógica sólida para los movimientos y combinaciones de casillas, condiciones claras de victoria y derrota, y una interfaz gráfica interactiva que mejora la experiencia del usuario mediante la implementación de librerías específicas. Si bien es cierto, hubieron alcances que no se realizaron, como la implementación del transcurso del tiempo en la ventana de SDL2, las animaciones para el movimiento y fusión de las casillas y el rastreo de la máxima puntuación registrada; el balance es positivo, pues se cumplieron los 3 objetivos específicos del proyecto, como se mencionó.
+
+En cuanto a las posibles mejoras del proyecto, se tiene que se podría implementar el ingreso del tamaño del tablero y las instrucciones dentro de la interfaz gráfica; es decir, que se muestre una ventana para solicitar los datos del usuario y luego otra para jugar. De igual manera, se podría mejorar el aspecto de la interfaz gráfica con animaciones sutiles para el movimiento, fusión y aparición de casillas en el tablero. Finalmente, se podría mostrar un mensaje dentro de la ventana al perder o ganar. 
 
 # Referencias bibliográficas
 1. Meson Development Team, s.f. [Online]. Available: https://mesonbuild.com/Quick-guide.html
