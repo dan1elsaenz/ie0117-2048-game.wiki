@@ -172,6 +172,8 @@ Esta sección contiene la implementación necesaria para mostrar una interfaz gr
 
 Específicamente, la función se encarga de inicializar las variables necesarias para la ventana: establece el tamaño de las celdas del tablero en píxeles y define el color de fondo. También, se carga la fuente, configura el tamaño a utilizar y establece el color a utilizar para renderizar las celdas.
 
+Primero, carga la puntuación del usuario a la ventana para ser renderizada. Esta se muestra en la parte izquierda de la ventana creada.
+
 Ahora bien, para cargar los datos de casilla del tablero a la ventana, se utiliza un `for` anidado dentro de otro `for`, con el fin de recorrer `game->tablero`, entrada por entrada. Entonces, se renderiza cada elemento `SDL_Rect cell`, al indicar su tamaño en píxeles. Con respecto al color de la celda, dependiendo de su contenido que tenga en la posición del tablero, se le asigna un color en específico.
 
 En cuanto al texto de la celda, de igual manera, dentro del loop, se verifica que la celda en cuestión no esté vacía (en caso de estarlo, no se muestra texto). Luego, se coloca en el centro de la casilla y se renderiza.
@@ -181,15 +183,13 @@ Al salir de los loops en cuestión, se liberan los recursos que se accedieron pa
 ## `main.c`
 - `main()`
 
-Se inicializa el generador de números aleatorios usando `srand(time(NULL))`, seguidamente se declara una variable `direccion`, la estructura de juego `game` y se le pide al usuario una entrada del tamaño del tablero que para que sea valida debe de estar entre 3 y 5. Seguidamente se inicializa SDL para la ejecucion de la interfaz `SDL_Init(SDL_INIT_VIDEO)`, se inicializa el manejo de fuentes `(TTF_Init() < 0)`, se crea la ventana `SDL_CreateWindow1` la cual recibe como uno de sus argumentos el tamaño del tablero y finalmente se crea el renderizado `SDL_Renderer`.
+Se inicializa el seed para números aleatorios usando el tiempo actual, por medio de `srand(time(NULL))`. Seguidamente, se declara una variable `direccion`, la estructura de juego `game` y se le pide al usuario una entrada del tamaño del tablero que para que sea valida debe de estar entre 3 y 5, al llamar a la función `checkSize()`. Luego, se inicializa SDL2 para la ejecución de la interfaz `SDL_Init(SDL_INIT_VIDEO)`, se inicializa el manejo de fuentes con `TTF_Init()`, se crea la ventana `SDL_CreateWindow()` la cual recibe como uno de sus argumentos el tamaño del tablero (dependiendo del número de casillas ingresada, este varía) y finalmente se crea el renderer `SDL_Renderer`.
 
-Una vez se crea la ventana y se inicializa el render se llama init_board(&game) para inicializar el tablero de juego, se agregan las dos primeras casillas random para inicializar el juego `addCasillaRandom(&game)` y se establece un bucle principal para verificar que el juego no haya terminado verificando `(!checkPerder(&game)` o que el usuario no haya ingresado q para salir `(!quit)`.
+Una vez se crea la ventana y se inicializa el renderer, se llama init_board(&game) para inicializar el tablero de juego, se agregan las dos primeras casillas random para iniciar el juego `addCasillaRandom(&game)` y se establece un bucle `while` principal para verificar que el juego no haya terminado con `checkPerder(&game) == ERROR_NONE` o que el usuario no haya ingresado `q` para salir, pues se revisa `!quit`. El ingreso de la tecla `q` cambia el valor de la variable `quit` a 1.
 
-Luego se da la gestion de eventos dentro del bucle que se encarga de verificar las entradas del usuario por medio de teclas o de las flechas con **q** para salir (!quit), **u** para mover arriba, **d** para mover abajo, **l** para mover hacia la izquierda y **r** para mover a la derecha. Cualquier otra entrada el sistema la reconoce como invalida. Una vez se verifique que sea valida la entrada del usuario se ejecutan   estas funciones dependiendo el caso que aplique `moverCasillas`, `addCasillaRandom` y `fusionarCasillas`  si el jugador no ha perdido o no ha ingresado **q** y se renderiza el tablero de acuerdo a lo ingresado `render_board(&game, renderer)`.
+Posteriormente, se da la gestión de eventos dentro del bucle que se encarga de verificar las entradas del usuario por medio de teclas o de las flechas con `q` para salir `(!quit)`, `u` para mover arriba, `d` para mover abajo, `l` para mover hacia la izquierda y `r` para mover a la derecha. Cualquier otra entrada el sistema la reconoce como inválida y se ignora dentro del loop. Una vez se verifique que sea válida la entrada del usuario, se ejecutan estas funciones dependiendo el caso que aplique `moverCasillas()`, `addCasillaRandom()` y `fusionarCasillas()`. Si el jugador no ha perdido o no ha ingresado `q`, se renderiza el tablero de acuerdo a lo ingresado con `render_board(&game, renderer)`.
 
-Una vez el jugador haya perdido o ingresado **q** se destruye el renderizado y la ventana, se liberan los recursos freeTablero(&game) y se finaliza SDL_ttf con TTF_Quit(). Y finalmente el programa retorna 0 indicando la salida.
-
-
+Una vez el jugador haya perdido o ingresado `q`, se destruye el renderer y la ventana, se liberan los recursos freeTablero(&game) de la memoria dinámica reservada y se finaliza SDL_ttf con TTF_Quit() y SDL2 con `SDL_Quit()`. Finalmente el programa sale con `exit(EXIT_SUCCESS)` indicando que el programa se ejecutó correctamente.
 
 ## Build system: Meson
 
@@ -203,9 +203,6 @@ Luego se incluyen los archivos *header* y la fuente que se encuentran en `includ
 Esto para tener una mayor claridad que a que parte del proyecto pertenece cada archivo de fuente, y posteriormente se unen todos los archivos de fuente en una sola línea que contiene todos los archivos `src = game_sources + gui_sources + main_source`. Y por último meson generará el ejecutable `2048`uniendo todas las estructuras previamente definidas. 
 
 Pero para que estas instrucciones puedan ejecutarse correctamente hay que seguir ciertos pasos.
-
-
-
 
 
 # Resultados
