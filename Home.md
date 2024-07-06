@@ -189,10 +189,6 @@ Una vez el jugador haya perdido o ingresado **q** se destruye el renderizado y l
 
 
 
-
-
-
-
 ## Build system: Meson
 
 Meson es un sistema de construcción de código abierto, su función en este proyecto es poder compilar y unir los archivos `main.c`, `movement.c`, `game-logic.c` y `gui.c` con sus respectivos archivos *header* en un solo ejecutable `2048`. En este archivo primero se definen las propiedades generales del proyecto como el nombre, lenguaje y versión. Posteriormente se definen las dependencias del proyecto `sdl2` y `sdl2_ttf`. Esto para que el meson durante la ejecución verificará si estas se encuentran instaladas para poder generar la carpeta `build`, en caso contrario indicará que no se encontró alguna de las dependencias. 
@@ -229,7 +225,7 @@ En este apartado se muestran algunos de los resultados obtenidos al momento de l
 <img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/condiciondeperdida.png" alt="Logo" width="470" height="195">
 
 * **Abandono de partida**: durante cualquier momento de la ejecución del juego, el usuario puede abandonar/quitar la partida. La siguiente imagen representa el texto donde se transmite la condición previamente explicada.
-<img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/condicion de salida.png" alt="Logo" width="470" height="195">
+<img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/condicion de salida.png" alt="Logo" width="460" height="218">
 
 
 # Referencias bibliográficas
