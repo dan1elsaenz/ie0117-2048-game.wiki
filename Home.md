@@ -211,6 +211,10 @@ Pero para que estas instrucciones puedan ejecutarse correctamente hay que seguir
 
 
 # Resultados
+En este apartado se muestran algunos de los resultados obtenidos al momento de la ejecución del programa para demostrar su funcionalidad.
+
+* 
+
 
 # Referencias bibliográficas
 1. Meson Development Team, s.f. [Online]. Available: https://mesonbuild.com/Quick-guide.html
