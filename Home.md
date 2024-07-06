@@ -213,7 +213,21 @@ Pero para que estas instrucciones puedan ejecutarse correctamente hay que seguir
 # Resultados
 En este apartado se muestran algunos de los resultados obtenidos al momento de la ejecución del programa para demostrar su funcionalidad.
 
-* 
+* **Entrada del usuario para escoger el tamaño del tablero**: A continuación se muestra el momento en el que se le pide al usuario ingresar el tamaño del tablero tanto cuando ingresa opciones válidas como opciones no validas.
+<img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/validacion de entrada.jpeg" alt="Logo" width="420" height="195">
+
+* **Tablero 3x3**: En esta sección  se muestra el tablero de 3 casillas por 3 casillas.
+ <img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/tablero3x3.png" alt="Logo" width="150" height="150">
+
+* **Tablero 4x4**: En esta sección  se muestra el tablero de 4 casillas por 4 casillas.
+* <img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/tablero4x4.png" alt="Logo" width="150" height="150">
+
+* **Tablero 5x5**: En esta sección se muestra el tablero de 5 casillas por 5 casillas.
+* <img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/tablero5x5.jpeg" alt="Logo" width="150" height="150">
+
+* **Condición de pérdida**: En está
+* <img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/condiciondeperdida.png" alt="Logo" width="470" height="195">
+* <img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/condicion de salida.png" alt="Logo" width="470" height="195">
 
 
 # Referencias bibliográficas
