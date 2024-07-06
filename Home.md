@@ -217,18 +217,19 @@ En este apartado se muestran algunos de los resultados obtenidos al momento de l
 <img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/validacion de entrada.jpeg" alt="Logo" width="420" height="195">
 
 * **Tablero 3x3**: En esta sección  se muestra el tablero de 3 casillas por 3 casillas.
- <img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/tablero3x3.png" alt="Logo" width="150" height="150">
+<img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/tablero3x3.png" alt="Logo" width="150" height="150">
 
 * **Tablero 4x4**: En esta sección  se muestra el tablero de 4 casillas por 4 casillas.
- <img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/tablero4x4.png" alt="Logo" width="150" height="150">
+<img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/tablero4x4.png" alt="Logo" width="150" height="150">
 
 * **Tablero 5x5**: En esta sección se muestra el tablero de 5 casillas por 5 casillas.
- <img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/tablero5x5.jpeg" alt="Logo" width="150" height="150">
+<img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/tablero5x5.jpeg" alt="Logo" width="150" height="150">
 
 * **Condición de pérdida**: En la siguiente figura, el programa notifica al usuario cuando ocurre la condición de perdida de la partida. Además se le muestra al usuario los puntos obtenidos al terminar el juego.
- <img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/condiciondeperdida.png" alt="Logo" width="470" height="195">
+<img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/condiciondeperdida.png" alt="Logo" width="470" height="195">
+
 * **Abandono de partida**: durante cualquier momento de la ejecución del juego, el usuario puede abandonar/quitar la partida. La siguiente imagen representa el texto donde se transmite la condición previamente explicada.
- <img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/condicion de salida.png" alt="Logo" width="470" height="195">
+<img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/condicion de salida.png" alt="Logo" width="470" height="195">
 
 
 # Referencias bibliográficas
