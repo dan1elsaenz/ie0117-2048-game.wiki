@@ -89,6 +89,8 @@ El directorio `include` contiene los archivos de cabecera o *header files*, que 
 
 En el directorio `build`, se incluyó el archivo `meson.build` para la construcción del proyecto y la inclusión de las dependencias utilizadas, en este caso, la biblioteca de **SDL2**.
 
+Además, se implementó un struct denominado `ErrorCode` para el manejo de errores en el programa. Entre los errores que abarca, se encuentran punteros a `NULL`, fallos al reservar memoria dinámica y el caso en el que no hay errores.
+
 ## `game-logic.c`
 
 Como nota general para las funciones que reciben un puntero `Game* game`, se implementaron *pointer guards* para validar el argumento ingresado y que no se vaya a acceder a memoria no disponible.
