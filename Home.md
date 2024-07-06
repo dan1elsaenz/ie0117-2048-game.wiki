@@ -2,7 +2,7 @@
 <br />
 <div align="center">
   <a href="https://github.com/DanielSaenz11/IE0117-2048-game">
-    <img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/2048.png" alt="Logo" width="80" height="80">
+    <img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/images/2048.png" alt="Logo" width="80" height="80">
   </a>
 
 <h1 align="center">Proyecto de final de curso - Programación bajo plataformas abiertas IE-0117</h1>
@@ -209,22 +209,22 @@ Pero para que estas instrucciones puedan ejecutarse correctamente hay que seguir
 En este apartado se muestran algunos de los resultados obtenidos al momento de la ejecución del programa para demostrar su funcionalidad.
 
 * **Entrada del usuario para escoger el tamaño del tablero**: A continuación se muestra el momento en el que se le pide al usuario ingresar el tamaño del tablero tanto cuando ingresa opciones válidas como opciones no validas.
-<img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/validacion de entrada.jpeg" alt="Logo" width="420" height="195">
+<img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/images/validacion de entrada.jpeg" alt="Logo" width="420" height="195">
 
 * **Tablero 3x3**: En esta sección  se muestra el tablero de 3 casillas por 3 casillas.
-<img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/tablero3x3.png" alt="Logo" width="200" height="200">
+<img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/images/tablero3x3.png" alt="Logo" width="200" height="200">
 
 * **Tablero 4x4**: En esta sección  se muestra el tablero de 4 casillas por 4 casillas.
-<img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/tablero4x4.png" alt="Logo" width="200" height="200">
+<img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/images/tablero4x4.png" alt="Logo" width="200" height="200">
 
 * **Tablero 5x5**: En esta sección se muestra el tablero de 5 casillas por 5 casillas.
-<img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/tablero5x5.jpeg" alt="Logo" width="200" height="200">
+<img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/images/tablero5x5.jpeg" alt="Logo" width="200" height="200">
 
 * **Condición de pérdida**: En la siguiente figura, el programa notifica al usuario cuando ocurre la condición de perdida de la partida. Además se le muestra al usuario los puntos obtenidos al terminar el juego.
-<img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/condiciondeperdida.png" alt="Logo" width="420" height="135">
+<img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/images/condiciondeperdida.png" alt="Logo" width="420" height="135">
 
 * **Abandono de partida**: durante cualquier momento de la ejecución del juego, el usuario puede abandonar/quitar la partida. La siguiente imagen representa el texto donde se transmite la condición previamente explicada.
-<img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/condicion de salida.png" alt="Logo" width="420" height="135">
+<img src="https://github.com/DanielSaenz11/IE0117-2048-game/blob/main/images/condicion de salida.png" alt="Logo" width="420" height="135">
 
 Además, se utilizó `valgrind` para analizar si hay memory leaks dentro del programa y si la memoria reservada del heap se está liberando correctamente para el tablero. Después de una breve investigación, se determinó que es normal que al utilizar programas para interfaces gráficas como SDL2, no se libere toda la memoria; es decir, que quede memoria en condición de **still reachable**, la cual es utilizada por la computadora al finalizar la ejecución del programa. Es una situación usual entre los usuarios de SDL2, mientras no aumente el número de memoria **still reachable** (se cumple la condición en el caso del proyecto), por lo que, no hay preocupación mayor con esta situación.
 
